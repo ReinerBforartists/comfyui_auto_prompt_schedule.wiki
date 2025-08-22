@@ -14,3 +14,13 @@ Note that the Auto prompt schedule node does NOT appear in the Comfy manager yet
 - Paste in your list of prompts into the text field. OR define a path to the text file with your list of prompts. In this case the text in the text prompt is overwritten.
 - Connect the Schedule Text output with the Prompt Schedule list of keyframes text field.
 
+A picture says more than a thousand words.
+
+![Explanation](./img/explanation.jpg)
+
+
+## Example Workflow
+The example workflow uses the Prompt Schedule Node from Fizzledorf. It is a batch workflow to generate multiple images from the list of prompts in one go. Paste in your prompt list, turn up the number of runs, press run.
+
+![Explanation](./example_workflows/auto_prompt_schedule_example_workflow.png)
+
