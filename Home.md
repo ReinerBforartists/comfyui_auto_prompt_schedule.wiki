@@ -1,4 +1,4 @@
-# ##Installation
+## Installation
 
 To install Auto Prompt Schedule in addition to an existing installation of ComfyUI, you need to follow the following steps:
 
@@ -8,7 +8,7 @@ To install Auto Prompt Schedule in addition to an existing installation of Comfy
 
 Note that the Auto prompt schedule node does NOT appear in the Comfy manager yet. You can find it in the Text category. Or by a double click and type in Auto Prompt.
 
-##Usage
+## Usage
 
 - Prepare a list of prompts. One line of text is one prompt.
 - Paste in your list of prompts into the text field. OR define a path to the text file with your list of prompts. In this case the text in the text prompt is overwritten.
